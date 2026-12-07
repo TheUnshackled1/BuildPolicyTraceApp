@@ -1,0 +1,10 @@
+{
+  "description": "Helps university policy teams manage fictional policy records, detect inconsistencies, review supersession decisions, and track cited answers and audit history.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
